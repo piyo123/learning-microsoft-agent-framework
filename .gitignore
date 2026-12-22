@@ -420,3 +420,7 @@ CodeCoverage/
 *.VisualState.xml
 TestResult.xml
 nunit-*.xml
+
+# GitHub Pages
+.venv-docs/
+site/
