@@ -1,0 +1,11 @@
+{
+  "policy_id": "PUR-2026-07",
+  "currency": "JPY",
+  "discount_tiers": [
+    {"min_quantity": 1, "discount_percent": 0},
+    {"min_quantity": 5, "discount_percent": 3},
+    {"min_quantity": 10, "discount_percent": 5}
+  ],
+  "rounding": "floor_jpy",
+  "shipping_fee_jpy": 0
+}
